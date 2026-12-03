@@ -1,0 +1,9 @@
+project: savantenvs/fsearch
+target: fuzz-query
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-query/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_query
+    libfuzzer: true
+    timeout: 5
